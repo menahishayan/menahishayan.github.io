@@ -394,6 +394,16 @@ export const commencementPhotos: CommencementPhoto[] = [
 export const pressFeatures: PressFeature[] = [
   {
     outlet: "Northeastern Global News",
+    title:
+      "From commencement speaker to AI product management, this grad is having a year",
+    url: "https://news.northeastern.edu/2026/12/09/t-mobile-ai-customer-service/",
+    date: "Dec 9, 2026",
+    quote:
+      "One of the things I'm leading is trying to understand how do we make it a more pleasant experience.",
+    type: "article",
+  },
+  {
+    outlet: "Northeastern Global News",
     title: "Alan McKim of Clean Harbors says Northeastern changed his life",
     url: "https://news.northeastern.edu/2026/04/29/alan-mckim-commencement-speech-2026/",
     date: "Apr 29, 2026",
