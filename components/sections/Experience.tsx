@@ -147,7 +147,7 @@ export default function Experience() {
 
           <div className="space-y-8">
             {workExperience.map((exp, i) => (
-              <ExperienceCard key={exp.company} exp={exp} index={i} />
+              <ExperienceCard key={`${exp.company}-${exp.period}`} exp={exp} index={i} />
             ))}
           </div>
         </div>

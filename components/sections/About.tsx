@@ -111,7 +111,7 @@ export default function About() {
                   className="font-display font-bold text-white mb-1"
                   style={{ fontSize: "clamp(1.8rem, 4vw, 2.5rem)" }}
                 >
-                  63%
+                  73%
                 </div>
                 <div className="text-xs font-display font-bold text-[#00a8ff] uppercase tracking-[0.2em] mb-1">
                   Impact at T-Mobile

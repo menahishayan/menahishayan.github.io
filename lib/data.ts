@@ -111,12 +111,27 @@ export const reactIndiaPhotos: Photo[] = [
 export const workExperience: WorkExperience[] = [
   {
     company: "T-Mobile",
-    role: "AI Product Manager",
+    role: "Product Manager – Consumer AI, T-Life",
+    period: "May 2026 — Present",
+    location: "Bellevue, WA",
+    color: "#E91E8C",
+    metrics: [
+      { value: "41%", label: "Reduction in customer support escalations MoM" },
+    ],
+    highlights: [
+      "Led product for 611 realtime voice AI",
+      "Led AI go-to-market support for Experience 2.0, T-Mix, and the iPhone Duo launch",
+    ],
+    link: "https://t-mobile.com",
+  },
+  {
+    company: "T-Mobile",
+    role: "AI Product Manager Intern",
     period: "May 2025 — Aug 2025",
     location: "Bellevue, WA",
     color: "#E91E8C",
     metrics: [
-      { value: "63%", label: "Reduction in insurance support escalations QoQ" },
+      { value: "73%", label: "Reduction in insurance support escalations QoQ" },
       { value: "+6", label: "NPS & CSAT improvement across 100k+ scores" },
     ],
     highlights: [
@@ -462,7 +477,7 @@ export const pressFeatures: PressFeature[] = [
 
 // Marquee items for stats banner
 export const marqueeItems: MarqueeItem[] = [
-  { text: "63% Support Escalation Reduction", isStat: true },
+  { text: "73% Support Escalation Reduction", isStat: true },
   { text: "React Summit · Amsterdam 2025" },
   { text: "11.2x ARR Growth at Zenduty", isStat: true },
   { text: "TheGeekConf · Berlin 2024" },
