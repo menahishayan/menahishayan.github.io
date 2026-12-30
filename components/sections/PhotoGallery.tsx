@@ -3,7 +3,6 @@
 import { useRef, useState, useEffect } from "react";
 import { motion } from "framer-motion";
 import Image from "next/image";
-import { fadeUpVariant, staggerContainer } from "@/lib/variants";
 import { reactIndiaPhotos as photos } from "@/lib/data";
 
 export default function PhotoGallery() {
@@ -36,32 +35,9 @@ export default function PhotoGallery() {
   };
 
   return (
-    <section className="py-20 bg-[#080808] overflow-hidden">
-      <div className="max-w-[1200px] mx-auto px-6 md:px-12 lg:px-16 mb-8">
-        <motion.div
-          variants={staggerContainer}
-          initial="hidden"
-          whileInView="visible"
-          viewport={{ once: true, margin: "-100px" }}
-          className="flex items-end justify-between gap-4"
-        >
-          <motion.div variants={fadeUpVariant}>
-            <p className="text-[#e91e8c] font-display text-xs tracking-[0.3em] uppercase mb-2">
-              On Stage
-            </p>
-            <h3
-              className="font-display font-bold text-white leading-tight"
-              style={{ fontSize: "clamp(1.5rem, 3.5vw, 2.5rem)" }}
-            >
-              React India 2023
-            </h3>
-            <p className="text-[#555555] font-body text-sm mt-1">
-              Goa, India · October 2023
-            </p>
-          </motion.div>
-
-          {/* Scroll controls */}
-          <motion.div variants={fadeUpVariant} className="flex items-center gap-2 flex-shrink-0">
+    <div className="mt-14">
+      {/* Scroll controls */}
+      <div className="flex justify-end gap-2 mb-4">
             <button
               onClick={() => scroll("left")}
               className="w-10 h-10 rounded-full glass border border-white/10 flex items-center justify-center text-[#a0a0a0] hover:text-white hover:bg-white/[0.08] transition-all"
@@ -80,14 +56,12 @@ export default function PhotoGallery() {
                 <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5l7 7-7 7" />
               </svg>
             </button>
-          </motion.div>
-        </motion.div>
       </div>
 
       {/* Horizontal scroll strip */}
       <div
         ref={scrollRef}
-        className="flex gap-4 overflow-x-auto scrollbar-hide px-6 md:px-12 lg:px-16 pb-4"
+        className="flex gap-4 overflow-x-auto scrollbar-hide py-2"
         style={{ scrollbarWidth: "none", msOverflowStyle: "none" }}
       >
         {photos.map((photo, i) => (
@@ -190,6 +164,6 @@ export default function PhotoGallery() {
           </p>
         </motion.div>
       )}
-    </section>
+    </div>
   );
 }

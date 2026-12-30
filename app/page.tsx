@@ -4,7 +4,6 @@ import StatsBanner from "@/components/sections/StatsBanner";
 import About from "@/components/sections/About";
 import Experience from "@/components/sections/Experience";
 import Speaking from "@/components/sections/Speaking";
-import PhotoGallery from "@/components/sections/PhotoGallery";
 import OpenSource from "@/components/sections/OpenSource";
 import Press from "@/components/sections/Press";
 import Testimonials from "@/components/sections/Testimonials";
@@ -18,10 +17,9 @@ export default function Home() {
       <StatsBanner />
       <About />
       <Experience />
-      <Speaking />
-      <PhotoGallery />
-      <OpenSource />
       <Press />
+      <OpenSource />
+      <Speaking />
       <Testimonials />
       <Contact />
     </main>

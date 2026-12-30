@@ -3,9 +3,9 @@ import Link from "next/link";
 const pages = [
   { label: "About", href: "/about" },
   { label: "Experience", href: "/experience" },
-  { label: "Speaking", href: "/speaking" },
-  { label: "Open Source", href: "/open-source" },
   { label: "Press", href: "/press" },
+  { label: "Open Source", href: "/open-source" },
+  { label: "Speaking", href: "/speaking" },
 ];
 
 function toHomeAnchor(href: string): string {

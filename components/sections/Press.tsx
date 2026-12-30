@@ -73,7 +73,7 @@ export default function Press() {
         >
           <motion.div variants={fadeUpVariant}>
             <SectionHeader
-              number="06"
+              number="04"
               title="Press"
               subtitle="In the news, on the stage, and on the record."
             />

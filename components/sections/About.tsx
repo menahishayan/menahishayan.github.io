@@ -101,25 +101,6 @@ export default function About() {
                   </div>
                 </motion.div>
               ))}
-
-              {/* Extra card: T-Mobile impact */}
-              <motion.div
-                variants={slideInLeftVariant}
-                className="glass rounded-xl p-5 border-l-4 border-[#00a8ff] hover:bg-white/[0.05] transition-all duration-300"
-              >
-                <div
-                  className="font-display font-bold text-white mb-1"
-                  style={{ fontSize: "clamp(1.8rem, 4vw, 2.5rem)" }}
-                >
-                  73%
-                </div>
-                <div className="text-xs font-display font-bold text-[#00a8ff] uppercase tracking-[0.2em] mb-1">
-                  Impact at T-Mobile
-                </div>
-                <div className="text-sm text-[#a0a0a0] font-body leading-snug">
-                  Reduction in insurance support escalations QoQ
-                </div>
-              </motion.div>
             </motion.div>
           </div>
         </motion.div>
