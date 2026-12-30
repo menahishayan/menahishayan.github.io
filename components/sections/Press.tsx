@@ -4,6 +4,7 @@ import { useState } from "react";
 import { motion } from "framer-motion";
 import Image from "next/image";
 import Link from "next/link";
+import { PhotoJsonLd } from "@/components/ui/PhotoJsonLd";
 import { SectionHeader } from "@/components/ui/SectionHeader";
 import { CommencementModal } from "@/components/ui/CommencementModal";
 import { featuredPress, pressFeatures, commencementPhotos, PressFeature } from "@/lib/data";
@@ -73,14 +74,14 @@ export default function Press() {
         >
           <motion.div variants={fadeUpVariant}>
             <SectionHeader
-              number="06"
+              number="04"
               title="Press"
               subtitle="In the news, on the stage, and on the record."
             />
           </motion.div>
 
           {/* Featured: commencement speech video */}
-          <motion.div variants={fadeUpVariant} className="mb-14">
+          <div className="mb-14">
             <div className="p-[1px] rounded-2xl bg-gradient-to-r from-[#e91e8c] to-[#00a8ff]">
               <div className="bg-[#0f0f0f] rounded-2xl overflow-hidden grid md:grid-cols-2 gap-0">
                 <div className="aspect-video md:aspect-auto relative bg-[#111] overflow-hidden">
@@ -179,6 +180,7 @@ export default function Press() {
                       >
                         <Image
                           src={photo.src}
+                          overrideSrc={photo.src}
                           alt={photo.alt}
                           fill
                           className="object-cover group-hover:scale-105 transition-transform duration-500"
@@ -190,7 +192,7 @@ export default function Press() {
                 </div>
               </div>
             </div>
-          </motion.div>
+          </div>
 
           {/* Press grid */}
           <motion.div
@@ -206,6 +208,8 @@ export default function Press() {
           </motion.div>
         </motion.div>
       </div>
+
+      <PhotoJsonLd photos={commencementPhotos} />
 
       {showCommencementModal && (
         <CommencementModal

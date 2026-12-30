@@ -6,6 +6,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { SectionHeader } from "@/components/ui/SectionHeader";
 import { TalkModal } from "@/components/ui/TalkModal";
+import PhotoGallery from "@/components/sections/PhotoGallery";
 import { featuredTalk, pastTalks, talkDetailsMap, getTalkSlug, Talk } from "@/lib/data";
 import { fadeUpVariant, staggerContainer, staggerContainerFast } from "@/lib/variants";
 
@@ -160,7 +161,7 @@ export default function Speaking() {
         >
           <motion.div variants={fadeUpVariant}>
             <SectionHeader
-              number="04"
+              number="06"
               title="Speaking"
               subtitle="From Bengaluru to Berlin. From Goa to Amsterdam."
             />
@@ -260,6 +261,8 @@ export default function Speaking() {
             ))}
           </motion.div>
         </motion.div>
+
+        <PhotoGallery />
       </div>
 
       {/* Talk detail modal */}

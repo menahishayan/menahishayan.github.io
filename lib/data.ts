@@ -82,28 +82,33 @@ export function getProjectBySlug(slug: string): OpenSourceProject | undefined {
   return openSourceProjects.find((p) => p.slug === slug);
 }
 
-export type Photo = { src: string; alt: string };
+export type Photo = { src: string; alt: string; caption: string };
 
 export const reactIndiaPhotos: Photo[] = [
   {
     src: "/photos/react-india-2023/shayan-menahi-react-india-2023-talk-session.jpg",
-    alt: "Shayan Menahi speaking on stage at React India 2023 in Goa",
+    alt: "Shayan Menahi speaking into a microphone during a panel discussion at React India 2023",
+    caption: "Answering a question during a panel at React India 2023.",
   },
   {
     src: "/photos/react-india-2023/shayan-menahi-react-india-2023-speaker-moment.jpg",
-    alt: "Shayan Menahi presenting to the audience at React India 2023",
+    alt: "Shayan Menahi presenting at React India 2023 in front of a mobile widget demo",
+    caption: "Walking through a mobile widget demo at React India 2023.",
   },
   {
     src: "/photos/react-india-2023/shayan-menahi-react-india-2023-backstage.jpg",
-    alt: "Shayan Menahi backstage at React India 2023 conference",
+    alt: "Shayan Menahi speaking from the podium at React India 2023",
+    caption: "Speaking from the podium at React India 2023.",
   },
   {
     src: "/photos/react-india-2023/shayan-menahi-react-india-2023-conference.jpg",
-    alt: "Shayan Menahi at the React India 2023 conference venue",
+    alt: "Shayan Menahi gesturing toward the screen during a talk at React India 2023",
+    caption: "Pointing to the screen mid-talk at React India 2023.",
   },
   {
     src: "/photos/react-india-2023/shayan-menahi-react-india-2023-crowd.jpg",
-    alt: "Audience crowd at Shayan Menahi's React India 2023 talk",
+    alt: "Shayan Menahi on stage delivering a talk at React India 2023",
+    caption: "Delivering a talk at React India 2023.",
   },
 ];
 
@@ -111,24 +116,40 @@ export const reactIndiaPhotos: Photo[] = [
 export const workExperience: WorkExperience[] = [
   {
     company: "T-Mobile",
-    role: "AI Product Manager",
+    role: "Product Manager – Consumer AI, T-Life",
+    period: "May 2026 — Present",
+    location: "Bellevue, WA",
+    color: "#E91E8C",
+    metrics: [
+      { value: "73%", label: "Reduction in insurance support escalations QoQ" },
+      { value: "41%", label: "Reduction in customer support escalations MoM" },
+      { value: "+6", label: "NPS & CSAT improvement across 100k+ scores" },
+    ],
+    highlights: [
+      "Led product for 611 realtime voice AI and AI support for enterprise GTM initiatives (Experience 2.0, Flexible Equipment Installment Plans, Picks Economy)",
+      "Ideated AI for T-Life that cut insurance support escalations, significantly reducing cost of support",
+      "Redesigned the Protection 360 insurance experience for millions of users, reducing purchase and claims friction by ~17%, and planned the AI strategy for advanced claim filing",
+    ],
+    link: "https://t-mobile.com",
+  },
+  {
+    company: "T-Mobile",
+    role: "Product Management Intern",
     period: "May 2025 — Aug 2025",
     location: "Bellevue, WA",
     color: "#E91E8C",
     metrics: [
-      { value: "63%", label: "Reduction in insurance support escalations QoQ" },
-      { value: "+6", label: "NPS & CSAT improvement across 100k+ scores" },
+      { value: "8x", label: "Faster content time-to-launch" },
     ],
     highlights: [
-      "Led UX research strategy and AI product vision for T-Life — T-Mobile's flagship consumer app serving millions of subscribers",
-      "Redesigned Protection 360 insurance experience, driving a 17% friction reduction in key user flows",
-      "Architected cross-team CMS pipeline that cut content time-to-launch by 8x",
+      "Ideated a cross-team CMS pipeline for customer-facing AI bots, cutting time-to-launch from 2 months by 8x ahead of the iPhone 17 pre-order announcement",
+      "Aided UX research strategy and demo readiness for the T-Life Shopping AI Assistant",
     ],
     link: "https://t-mobile.com",
   },
   {
     company: "Zenduty",
-    role: "Founding Engineer (SWE II)",
+    role: "Founding Engineer",
     period: "Nov 2021 — Aug 2024",
     location: "Bengaluru, India",
     color: "#00A8FF",
@@ -137,9 +158,10 @@ export const workExperience: WorkExperience[] = [
       { value: "23%", label: "Boost in sign-up conversions" },
     ],
     highlights: [
-      "Joined as first engineering hire; shaped the entire frontend architecture from zero to production scale",
-      "Led a 5-person frontend engineering team building React and React Native systems at scale",
-      "Increased net profit margin by 20% through targeted technical and product optimizations",
+      "Scaled a seed-funded 4-person startup to $2M ARR and profitability, growing the team 8x, through to its acquisition by Xurrent",
+      "Led the engineering team building and improving the web and mobile apps",
+      "Redesigned onboarding and landing pages, led A/B testing and user-behavior analysis, and pushed data-driven decisions that boosted sign-up conversions by ~23%",
+      "Contributed to a 20% increase in profit margins through product decisions",
     ],
     link: "https://zenduty.com",
   },
@@ -462,7 +484,7 @@ export const pressFeatures: PressFeature[] = [
 
 // Marquee items for stats banner
 export const marqueeItems: MarqueeItem[] = [
-  { text: "63% Support Escalation Reduction", isStat: true },
+  { text: "73% Support Escalation Reduction", isStat: true },
   { text: "React Summit · Amsterdam 2025" },
   { text: "11.2x ARR Growth at Zenduty", isStat: true },
   { text: "TheGeekConf · Berlin 2024" },

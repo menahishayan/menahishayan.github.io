@@ -115,6 +115,7 @@ export function CommencementModal({ press, photos, onClose }: CommencementModalP
                 >
                   <Image
                     src={photo.src}
+                    overrideSrc={photo.src}
                     alt={photo.alt}
                     fill
                     className="object-cover group-hover:scale-105 transition-transform duration-500"
@@ -169,6 +170,7 @@ export function CommencementModal({ press, photos, onClose }: CommencementModalP
             <div className="relative w-full max-h-[75vh] rounded-2xl overflow-hidden">
               <Image
                 src={photos[lightbox].src}
+                overrideSrc={photos[lightbox].src}
                 alt={photos[lightbox].alt}
                 width={1600}
                 height={1067}
