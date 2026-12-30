@@ -3,6 +3,7 @@ import Link from "next/link";
 import Image from "next/image";
 import Navigation from "@/components/Navigation";
 import Contact from "@/components/sections/Contact";
+import { PhotoJsonLd } from "@/components/ui/PhotoJsonLd";
 import { featuredPress, commencementPhotos } from "@/lib/data";
 
 export const metadata: Metadata = {
@@ -26,6 +27,7 @@ export default function CommencementPage() {
   return (
     <main className="relative overflow-x-hidden">
       <Navigation />
+      <PhotoJsonLd photos={commencementPhotos} />
       <article className="pt-32 pb-20 bg-[#080808]">
         <div className="max-w-3xl mx-auto px-6 md:px-12">
           <Link
@@ -80,6 +82,7 @@ export default function CommencementPage() {
                 <div className="relative aspect-[3/2]">
                   <Image
                     src={photo.src}
+                    overrideSrc={photo.src}
                     alt={photo.alt}
                     fill
                     className="object-cover"

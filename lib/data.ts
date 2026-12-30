@@ -82,28 +82,33 @@ export function getProjectBySlug(slug: string): OpenSourceProject | undefined {
   return openSourceProjects.find((p) => p.slug === slug);
 }
 
-export type Photo = { src: string; alt: string };
+export type Photo = { src: string; alt: string; caption: string };
 
 export const reactIndiaPhotos: Photo[] = [
   {
     src: "/photos/react-india-2023/shayan-menahi-react-india-2023-talk-session.jpg",
-    alt: "Shayan Menahi speaking on stage at React India 2023 in Goa",
+    alt: "Shayan Menahi speaking into a microphone during a panel discussion at React India 2023",
+    caption: "Answering a question during a panel at React India 2023.",
   },
   {
     src: "/photos/react-india-2023/shayan-menahi-react-india-2023-speaker-moment.jpg",
-    alt: "Shayan Menahi presenting to the audience at React India 2023",
+    alt: "Shayan Menahi presenting at React India 2023 in front of a mobile widget demo",
+    caption: "Walking through a mobile widget demo at React India 2023.",
   },
   {
     src: "/photos/react-india-2023/shayan-menahi-react-india-2023-backstage.jpg",
-    alt: "Shayan Menahi backstage at React India 2023 conference",
+    alt: "Shayan Menahi speaking from the podium at React India 2023",
+    caption: "Speaking from the podium at React India 2023.",
   },
   {
     src: "/photos/react-india-2023/shayan-menahi-react-india-2023-conference.jpg",
-    alt: "Shayan Menahi at the React India 2023 conference venue",
+    alt: "Shayan Menahi gesturing toward the screen during a talk at React India 2023",
+    caption: "Pointing to the screen mid-talk at React India 2023.",
   },
   {
     src: "/photos/react-india-2023/shayan-menahi-react-india-2023-crowd.jpg",
-    alt: "Audience crowd at Shayan Menahi's React India 2023 talk",
+    alt: "Shayan Menahi on stage delivering a talk at React India 2023",
+    caption: "Delivering a talk at React India 2023.",
   },
 ];
 
